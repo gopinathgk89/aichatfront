@@ -14,7 +14,7 @@ function App() {
     setChat([...chat, { role: "user", text: message }]);
     setLoading(true);
 
-    const res = await fetch("https://aichatback-production.up.railway.app/chat", {
+    const res = await fetch("https://botback-production-9e4a.up.railway.app/chat", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
